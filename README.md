@@ -92,8 +92,6 @@ Ouvrir ensuite `Analyse_Immobilier.ipynb` pour consulter et exécuter l'analyse.
 ## 👨‍💻 Auteurs
 
 - **Saad El Baghdadi**
-- **Mohammed Amine El Basri**
-
 ---
 
 *Projet indépendant d'analyse de données consacré à l'étude du marché immobilier en Californie.*
