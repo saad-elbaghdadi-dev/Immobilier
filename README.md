@@ -196,15 +196,14 @@ Ouvrir le fichier `projet_groupe8.ipynb`, puis exécuter les cellules dans l'ord
 ## 👥 Membres du groupe
 
 **Groupe 8 – Immobilier**
-
-- El Basri Mohammed Amine
 - EL BAGHDADI Saad
+- El Basri Mohammed Amine
 
 **Département :** Génie Informatique  
 **Filière :** Informatique Décisionnelle et Intelligence Artificielle (IDIA)  
 **Établissement :** École Supérieure de Technologie – Oujda  
 **Université :** Université Mohammed Premier  
-**Année universitaire :** 2025–2026
+**Année universitaire :** 2026–2027
 
 ---
 
